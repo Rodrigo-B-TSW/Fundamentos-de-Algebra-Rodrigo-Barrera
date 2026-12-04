@@ -19,15 +19,12 @@
 > 2. Con operaciones entre filas hago ceros debajo de la diagonal (matriz escalonada).
 > 3. Resuelvo por sustitución hacia atrás: de la última fila a la primera.
 >
-> **Operaciones entre filas** ($R_i$ es la fila $i$):
+> **Tres reglas importantes:** 
 >
 > - Intercambiar filas: $R_i \leftrightarrow R_j$
 > - Multiplicar una fila por un número distinto de cero: $R_i \to kR_i$
 > - Sumar o restar a una fila un múltiplo de otra: $R_i \to R_i + kR_j$
->
-> Para evitar fracciones uso $R_i \to kR_i - mR_j$ (se multiplica la fila que se modifica y se resta un múltiplo de la fila pivote). Si una fila queda con un factor común, la divido.
- 
- 
+
 #### Ejercicio 37
  
 **Sistema:**
@@ -805,9 +802,7 @@ $$
 > 1. Escribo la matriz aumentada $[A \mid b]$.
 > 2. En cada columna: convierto el pivote (elemento de la diagonal) en $1$ y hago ceros **arriba y abajo** de él.
 > 3. Cuando a la izquierda queda la matriz identidad, la última columna es la solución.
->
-> En Gauss-Jordan no hace falta sustituir hacia atrás: la solución se lee directamente.
->
+
 > **Casos especiales:**
 >
 > - Si aparece una fila $0\ 0\ 0 \mid d$ con $d \neq 0$, equivale a $0=d$: el sistema **no tiene solución**.
